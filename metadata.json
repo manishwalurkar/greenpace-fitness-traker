@@ -1,0 +1,6 @@
+{
+  "name": "GreenPace",
+  "description": "Offline-first personal fitness tracker with daily goal progress rings, adaptive workout plans tailored to your limitations, and weight and activity progress charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
